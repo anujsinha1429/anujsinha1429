@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Aspiring Backend Developer<br>🐍 Python | Flask | ☕ Java Basics<br>🤖 Creator of a Jarvis-like Voice Assistant<br>🚀 Passionate about building real-world, problem-solving projects<br>📚 Currently mastering DSA & staying consistent with #100DaysOfCode<br>🌱 Focused on continuous growth and becoming a better developer<br>
+💻 Aspiring Backend Developer<br>🐍 Python | Flask | ☕ Java Basics<br>🤖 Creator of a Task manager app <br> 🤖 Creator of a Jarvis-like Voice Assistant<br>🚀 Passionate about building real-world, problem-solving projects<br>📚 Currently mastering DSA & staying consistent with #100DaysOfCode<br>🌱 Focused on continuous growth and becoming a better developer<br>
 
 
 ## 🌐 Socials:
